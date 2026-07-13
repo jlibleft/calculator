@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>Calculator</title>
+<meta charset="utf-8">
+<meta name="viewport" content="flex-basis=device-flex-ba, initial-scale=1">
+
+<style>
+
+.mycontainer {
+  width: 100%;
+  overflow:auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+}
+.calc {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 10px;
+  padding: 20px;
+  background-color: #FDCEDF;
+  flex-basis: 40%;
+  height: 600px;
+  border-radius: 20px;
+  padding: 25px;
+}
+.screen{
+  background-color: #F9F5F6;
+  grid-column: span 5;
+  grid-row: span 2;
+  border-radius: 20px;
+}
+
+.btn{
+  background-color: #F2BED1;
+  color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.circle-btn{
+  color: #FFFFFF;
+  background-color: #757575;
+  border: none;
+  cursor: pointer;
+  border-radius: 70%;
+  font-size: 24px;
+}
+
+.long-btn {
+  grid-row: span 2;
+  background-color: #F2BED1;
+  color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.boxres {
+  flex-basis: 38%;
+}
+.results {
+  background-color: #FFFF;
+  height: 120px;
+}
+
+header {
+  padding: 30px;
+  text-align: center;
+  font-size: 45px;
+  color: #F2BED1;
+}
+</style>
+</head>
+<body style="background-color:#F8E8EE;">
+    <header>
+        <h1>My Calculator</h1>
+    </header>
+<div class="mycontainer">
+    <div class="calc"><div class="screen"></div>
+    <button class="circle-btn">C</button>
+    <button class="circle-btn">CE</button>
+    <button class="circle-btn"></button>
+    <button class="circle-btn"></button>
+    <button class="circle-btn">e</button>
+    <button class="btn">7</button>
+    <button class="btn">8</button>
+    <button class="btn">9</button>
+    <button class="btn">*</button>
+    <button class="btn">7</button>
+    <button class="btn">4</button>
+    <button class="btn">5</button>
+    <button class="btn">6</button>
+    <button class="btn">-</button>
+    <button class="btn">x</button>
+    <button class="btn">1</button>
+    <button class="btn">2</button>
+    <button class="btn">3</button>
+    <button class="long-btn">+</button>
+    <button class="btn">log</button>
+    <button class="btn">0</button>
+    <button class="btn">.</button>
+    <button class="btn">=</button>
+    <button class="btn">Sin</button>
+
+  </div>
+    <div class="boxres"><h1 style="color: #F2BED1;font-size: 40px;">Recent operations</h1><div class="results">pizzda</div></div>
+</div>
+
+<!--<h1 id="demo"></h1>-->
+<script>
+document.getElementById("demo").innerHTML = "Hello JavaScript!";
+</script>
+</body>
+</html>
