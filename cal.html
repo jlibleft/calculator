@@ -26,12 +26,19 @@
   height: 600px;
   border-radius: 20px;
   padding: 25px;
+    box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.1),
+    inset -2px -2px 3px rgb(0 0 0 / 0.1);
 }
 .screen{
   background-color: #F9F5F6;
   grid-column: span 5;
-  grid-row: span 2;
   border-radius: 20px;
+    box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.1),
+    inset -2px -2px 3px rgb(0 0 0 / 0.1);
+  font-size: 50px;
+  padding: 15px;
 }
 
 .btn{
@@ -40,6 +47,15 @@
   border: none;
   cursor: pointer;
   font-size: 24px;
+    box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.6),
+    inset -2px -2px 3px rgb(0 0 0 / 0.6);
+}
+
+.btn:active {
+  box-shadow:
+    inset -2px -2px 3px rgb(255 255 255 / 0.6),
+    inset 2px 2px 3px rgb(0 0 0 / 0.6);
 }
 
 .circle-btn{
@@ -49,6 +65,15 @@
   cursor: pointer;
   border-radius: 70%;
   font-size: 24px;
+    box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.6),
+    inset -2px -2px 3px rgb(0 0 0 / 0.6);
+}
+
+.circle-btn:active {
+  box-shadow:
+    inset -2px -2px 3px rgb(255 255 255 / 0.6),
+    inset 2px 2px 3px rgb(0 0 0 / 0.6);
 }
 
 .long-btn {
@@ -58,6 +83,15 @@
   border: none;
   cursor: pointer;
   font-size: 24px;
+    box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.6),
+    inset -2px -2px 3px rgb(0 0 0 / 0.6);
+}
+
+.long-btn:active {
+  box-shadow:
+    inset -2px -2px 3px rgb(255 255 255 / 0.6),
+    inset 2px 2px 3px rgb(0 0 0 / 0.6);
 }
 
 .boxres {
@@ -81,22 +115,22 @@ header {
         <h1>My Calculator</h1>
     </header>
 <div class="mycontainer">
-    <div class="calc"><div class="screen"></div>
+    <div class="calc"><div id="screen" class="screen">3</div>
     <button class="circle-btn">C</button>
     <button class="circle-btn">CE</button>
     <button class="circle-btn"></button>
     <button class="circle-btn"></button>
     <button class="circle-btn">e</button>
-    <button class="btn">7</button>
-    <button class="btn">8</button>
-    <button class="btn">9</button>
-    <button class="btn">*</button>
-    <button class="btn">7</button>
-    <button class="btn">4</button>
-    <button class="btn">5</button>
-    <button class="btn">6</button>
+    <button class="btn" id="7">7</button>
+    <button class="btn" id="8">8</button>
+    <button class="btn" id="9">9</button>
+    <button class="btn" id="*">*</button>
+    <button class="btn" id="power">x<sup>y</sup></button>
+    <button class="btn" id="4"">4</button>
+    <button class="btn" id="5">5</button>
+    <button class="btn" id="">6</button>
     <button class="btn">-</button>
-    <button class="btn">x</button>
+    <button class="btn">÷</button>
     <button class="btn">1</button>
     <button class="btn">2</button>
     <button class="btn">3</button>
@@ -108,12 +142,10 @@ header {
     <button class="btn">Sin</button>
 
   </div>
-    <div class="boxres"><h1 style="color: #F2BED1;font-size: 40px;">Recent operations</h1><div class="results">pizzda</div></div>
+    <div class="boxres"><h1 style="color: #F2BED1;font-size: 40px;">Recent operations</h1><div class="results"></div></div>
 </div>
 
 <!--<h1 id="demo"></h1>-->
-<script>
-document.getElementById("demo").innerHTML = "Hello JavaScript!";
-</script>
+<script src="calc.js"></script>
 </body>
 </html>
