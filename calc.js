@@ -1,18 +1,17 @@
-const n7 = document.getElementById("7");
 const screen = document.getElementById("screen");
-let display = "";
 
-const n8 = document.getElementById("8");
+function dis(idx) {
+    if (idx == "c"){
+        screen.textContent = "";
+    }
+    else if (idx == "ce"){
+        screen.textContent = screen.textContent.slice(0, -1);
+    }
+    else{
+        if(idx != "="){
+            screen.textContent = screen.textContent + idx;
+            console.log("dupa " + typeof(idx));
+        }
+    }
 
-
-n7.onclick = () => {
-    display = display + "7";
-    screen.textContent = display;
-    console.log("dupa");
-};
-
-n8.onclick = () => {
-    display = display + "8";
-    screen.textContent = display;
-    console.log("dupa");
-};
+}
